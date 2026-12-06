@@ -1,0 +1,3 @@
+pytest>=8
+httpx>=0.27
+PyWavelets>=1.5  # optional: cross-checks the built-in Haar transform
